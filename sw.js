@@ -1,5 +1,5 @@
-const CACHE_NAME = 'tsai-inventory-pwa-v90-20260706';
-const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.svg', './icon-512.svg'];
+const CACHE_NAME = 'tsai-inventory-pwa-v91-20261205';
+const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.svg', './icon-512.svg', './js/master-pin.js'];
 
 self.addEventListener('install', event => {
   // 逐項快取並容錯：單一資源失敗（例如某圖示暫時 404）不影響其他資源與整體安裝
